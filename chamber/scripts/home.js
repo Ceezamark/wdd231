@@ -40,7 +40,6 @@ function showWeatherUnavailable(message) {
     weatherFields.humidity.textContent = "—";
     weatherFields.wind.textContent = "—";
     weatherFields.updated.textContent = "—";
-    weatherFields.updated.removeAttribute("datetime");
     weatherStatus.textContent = message;
     weatherForecast.replaceChildren();
     const forecastStatus = document.createElement("p");
@@ -179,12 +178,14 @@ async function loadOwerriWeather() {
         weatherFields.humidity.textContent = Math.round(Number(current.humidity));
         weatherFields.wind.textContent = (Number(currentData.wind.speed) * 3.6).toFixed(1);
         const updatedAt = new Date(currentData.dt * 1000);
-        weatherFields.updated.textContent = `${new Intl.DateTimeFormat("en-NG", {
+        const updatedTime = document.createElement("time");
+        updatedTime.dateTime = updatedAt.toISOString();
+        updatedTime.textContent = `${new Intl.DateTimeFormat("en-NG", {
             dateStyle: "medium",
             timeStyle: "short",
             timeZone: owerriTimeZone
         }).format(updatedAt)} WAT`;
-        weatherFields.updated.dateTime = updatedAt.toISOString();
+        weatherFields.updated.replaceChildren(updatedTime);
 
         const days = getThreeDayForecast(forecastData, Number(forecastData.city?.timezone));
         displayForecast(days);
