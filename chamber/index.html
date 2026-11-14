@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Connect with local businesses, discover community opportunities, and grow with the Owerri Chamber of Commerce.">
+    <meta name="author" content="Chineme Ndu-Okoronkwo">
+    <title>Owerri Chamber of Commerce | WDD231</title>
+
+
+    <meta property="og:title" content="Owerri Chamber of Commerce | WDD231">
+    <meta property="og:description"
+        content="Connect with local businesses, discover community opportunities, and grow with the Owerri Chamber of Commerce.">
+    <meta property="og:image" content="images/business.png">
+    <meta property="og:url" content="https://ceezamark.github.io/wdd231/chamber/index.html">
+
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Owerri Chamber of Commerce | WDD231">
+    <meta name="twitter:description"
+        content="Connect with local businesses, discover community opportunities, and grow with the Owerri Chamber of Commerce.">
+    <meta name="twitter:image" content="images/business.png">
+    <meta name="twitter:url" content="https://ceezamark.github.io/wdd231/chamber/index.html">
+
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!-- JavaScript -->
+    <script src="scripts/config.js" defer></script>
+    <script src="scripts/home.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" class="logo-icon" alt="Owerri Chamber of Commerce Logo" width="50"
+                    height="50">
+                <span>Owerri Chamber of Commerce</span>
+            </a>
+
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">
+                ☰
+            </button>
+
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="join.html">Join</a>
+                <a href="discover.html">Discover</a>
+            </nav>
+
+            <button id="theme-button" aria-label="Toggle dark mode">
+                ◐
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="home-hero" aria-labelledby="home-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Owerri · Imo State</p>
+                <h1 id="home-title">A stronger local economy starts with connection.</h1>
+                <p class="hero-intro">
+                    Meet the people behind local businesses, find ways to take part, and make your next connection
+                    through the Owerri Chamber of Commerce.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="join.html">Become a member <span aria-hidden="true">→</span></a>
+                    <a class="text-link" href="directory.html">Explore the directory <span aria-hidden="true">↗</span></a>
+                </div>
+                <p class="hero-note">Local voices. Shared opportunity.</p>
+            </div>
+            <figure class="hero-image">
+                <img src="images/business.png" alt="A team working together in a bright, modern office"
+                    width="6720" height="4480" fetchpriority="high">
+                <figcaption><span>Business grows through people.</span> Start a conversation in Owerri.</figcaption>
+            </figure>
+        </section>
+
+        <section class="home-connect" aria-labelledby="connect-title">
+            <div class="section-heading">
+                <p class="eyebrow">A place to begin</p>
+                <h2 id="connect-title">Find your next connection</h2>
+                <p>Whether you run a business or are just getting to know the community, there is a good place to start.</p>
+            </div>
+
+            <div class="connection-list">
+                <article class="connection-item">
+                    <span class="connection-number" aria-hidden="true">01</span>
+                    <div>
+                        <h3>Meet local businesses</h3>
+                        <p>Browse the directory and discover businesses serving the Owerri community.</p>
+                    </div>
+                    <a href="directory.html" aria-label="Browse the business directory">View directory <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="connection-item">
+                    <span class="connection-number" aria-hidden="true">02</span>
+                    <div>
+                        <h3>Take part in community life</h3>
+                        <p>Explore local places and find inspiration for your next visit around Imo State.</p>
+                    </div>
+                    <a href="discover.html" aria-label="Discover the community">Discover Owerri <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="connection-item">
+                    <span class="connection-number" aria-hidden="true">03</span>
+                    <div>
+                        <h3>Make room to grow</h3>
+                        <p>Learn about membership and ways to connect with a wider business community.</p>
+                    </div>
+                    <a href="join.html" aria-label="Learn how to join the Chamber">Learn about joining <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="home-updates" aria-label="Current events and weather">
+            <section class="current-events" aria-labelledby="events-title">
+                <p class="eyebrow">Chamber calendar</p>
+                <h2 id="events-title">Current Events</h2>
+                <div class="events-empty" role="status">
+                    <span class="events-empty-mark" aria-hidden="true">—</span>
+                    <div>
+                        <h3>No events announced yet</h3>
+                        <p>Check back soon for confirmed Chamber events and community gatherings.</p>
+                    </div>
+                </div>
+                <a class="button button-light" href="discover.html">Explore the community <span aria-hidden="true">→</span></a>
+            </section>
+
+            <section class="weather-panel" aria-labelledby="weather-title">
+                <div class="weather-heading">
+                    <div>
+                        <p class="eyebrow">Live local conditions</p>
+                        <h2 id="weather-title">Owerri Weather</h2>
+                    </div>
+                    <p class="weather-location">Owerri, Imo State</p>
+                </div>
+                <p class="weather-status" id="weather-status" role="status" aria-live="polite" aria-atomic="true">
+                    Loading current weather for Owerri…
+                </p>
+                <div class="weather-current">
+                    <div>
+                        <p class="weather-label">Current temperature</p>
+                        <p class="weather-temperature"><span id="weather-temperature">—</span><span
+                                class="weather-unit">°C</span></p>
+                    </div>
+                    <p class="weather-condition" id="weather-condition">Waiting for live conditions</p>
+                </div>
+                <dl class="weather-details">
+                    <div>
+                        <dt>Feels like</dt>
+                        <dd><span id="weather-feels-like">—</span> °C</dd>
+                    </div>
+                    <div>
+                        <dt>Humidity</dt>
+                        <dd><span id="weather-humidity">—</span>%</dd>
+                    </div>
+                    <div>
+                        <dt>Wind speed</dt>
+                        <dd><span id="weather-wind">—</span> km/h</dd>
+                    </div>
+                    <div>
+                        <dt>Local update</dt>
+                        <dd><time id="weather-updated">—</time></dd>
+                    </div>
+                </dl>
+                <section class="weather-forecast" aria-labelledby="weather-forecast-title">
+                    <h3 id="weather-forecast-title">Three-day temperature forecast</h3>
+                    <div class="forecast-grid" id="weather-forecast" aria-live="polite">
+                        <p class="forecast-status">Forecast loading…</p>
+                    </div>
+                </section>
+                <p class="weather-source">Live data from OpenWeatherMap</p>
+            </section>
+        </section>
+
+        <section class="home-spotlights" aria-labelledby="spotlights-title">
+            <div class="spotlight-heading">
+                <div>
+                    <p class="eyebrow">From the directory</p>
+                    <h2 id="spotlights-title">Member Spotlights</h2>
+                </div>
+                <a class="text-link" href="directory.html">Meet more members <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="spotlight-grid" id="spotlight-grid" aria-live="polite">
+                <p class="spotlight-status">Loading member spotlights…</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contact-info">
+                <h2>Owerri Chamber of Commerce</h2>
+                <p>Owerri, Imo State, Nigeria</p>
+                <p>Email: info@owerrichamber.org</p>
+                <p>Phone: +234 800 000 0000</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/" aria-label="Facebook">
+                    <img src="images/facebook.png" alt="" width="40" height="40">
+                </a>
+                <a href="https://www.linkedin.com/in/chineme-mark-2679251a6/" aria-label="LinkedIn">
+                    <img src="images/linkedin.png" alt="" width="40" height="40">
+                </a>
+                <a href="https://www.youtube.com/" aria-label="YouTube">
+                    <img src="images/youtube.png" alt="" width="40" height="40">
+                </a>
+            </div>
+
+            <div class="development-info">
+                <p>WDD 231 Class Project</p>
+                <p>Chineme Ndu-Okoronkwo</p>
+                <p>&copy; <span id="current-year"></span> Owerri Chamber of Commerce</p>
+                <p>Last Modification: <span id="last-modified"></span></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
