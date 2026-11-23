@@ -1,5 +1,3 @@
-// SELECT HTML ELEMENTS
-
 const membersContainer = document.querySelector("#members-container");
 
 const gridButton = document.querySelector("#grid-button");
@@ -10,8 +8,6 @@ const navigation = document.querySelector("#navigation");
 
 const themeButton = document.querySelector("#theme-button");
 
-// GET MEMBERSHIP LEVEL
-
 function getMembership(level) {
     if (level === 3) {
         return "Gold Membership";
@@ -21,8 +17,6 @@ function getMembership(level) {
         return "Member";
     }
 }
-
-// DISPLAY BUSINESS MEMBERS
 
 function displayMembers(members) {
 
@@ -96,8 +90,6 @@ function displayMembers(members) {
 
 }
 
-// FETCH JSON DATA USING ASYNC/AWAIT
-
 async function getMembers() {
 
     try {
@@ -125,11 +117,7 @@ async function getMembers() {
 
 }
 
-// CALL THE FUNCTION
-
 getMembers();
-
-// GRID VIEW BUTTON
 
 gridButton.addEventListener("click", () => {
 
@@ -144,8 +132,6 @@ gridButton.addEventListener("click", () => {
 
 });
 
-// LIST VIEW BUTTON
-
 listButton.addEventListener("click", () => {
 
     membersContainer.classList.remove("members-grid");
@@ -158,8 +144,6 @@ listButton.addEventListener("click", () => {
     gridButton.setAttribute("aria-pressed", "false");
 
 });
-
-// MOBILE NAVIGATION
 
 menuButton.addEventListener("click", () => {
 
@@ -176,21 +160,15 @@ menuButton.addEventListener("click", () => {
 
 });
 
-// DARK MODE
-
 themeButton.addEventListener("click", () => {
 
     document.body.classList.toggle("dark-theme");
 
 });
 
-// DISPLAY COPYRIGHT YEAR
-
 const currentYear = document.querySelector("#current-year");
 
 currentYear.textContent = new Date().getFullYear();
-
-// DISPLAY LAST MODIFICATION DATE
 
 const lastModified = document.querySelector("#last-modified");
 

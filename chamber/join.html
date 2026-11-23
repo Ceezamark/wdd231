@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Owerri Chamber of Commerce membership and submit an application.">
+    <meta name="author" content="Chineme Ndu-Okoronkwo">
+    <title>Membership | Owerri Chamber of Commerce</title>
+    <meta property="og:title" content="Membership | Owerri Chamber of Commerce">
+    <meta property="og:description"
+        content="Learn about Owerri Chamber of Commerce membership and submit an application.">
+    <meta property="og:image" content="https://ceezamark.github.io/wdd231/chamber/images/logo.svg">
+    <meta property="og:url" content="https://ceezamark.github.io/wdd231/chamber/join.html">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Membership | Owerri Chamber of Commerce">
+    <meta name="twitter:description"
+        content="Learn about Owerri Chamber of Commerce membership and submit an application.">
+    <meta name="twitter:image" content="https://ceezamark.github.io/wdd231/chamber/images/logo.svg">
+    <meta name="twitter:url" content="https://ceezamark.github.io/wdd231/chamber/join.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/navigation.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" class="logo-icon" alt="Owerri Chamber of Commerce Logo" width="50"
+                    height="50">
+                <span>Owerri Chamber of Commerce</span>
+            </a>
+
+            <button id="menu-button" aria-label="Open navigation menu">
+                ☰
+            </button>
+
+            <nav id="navigation">
+                <a href="index.html">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="join.html" class="active">Join</a>
+                <a href="discover.html">Discover</a>
+            </nav>
+
+            <button id="theme-button" aria-label="Toggle dark mode">
+                ◐
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="join-intro" aria-labelledby="join-title">
+            <p class="eyebrow">Membership</p>
+            <h1 id="join-title">Build your business in Owerri</h1>
+            <p>Join a trusted network of local leaders working to strengthen commerce, connections, and opportunity across the city.</p>
+        </section>
+
+        <div class="join-layout">
+            <section class="application-panel" aria-labelledby="application-title">
+                <div class="panel-heading">
+                    <p class="eyebrow">Application</p>
+                    <h2 id="application-title">Tell us about yourself</h2>
+                    <p>Complete the required fields below. A Chamber representative will follow up about next steps.</p>
+                </div>
+
+                <form class="membership-form" method="get" action="thankyou.html">
+                    <div class="form-grid">
+                        <label class="field" for="first-name">
+                            <span>First Name</span>
+                            <input type="text" id="first-name" name="first-name" title="Enter your first name" autocomplete="given-name" required>
+                        </label>
+
+                        <label class="field" for="last-name">
+                            <span>Last Name</span>
+                            <input type="text" id="last-name" name="last-name" title="Enter your last name" autocomplete="family-name" required>
+                        </label>
+
+                        <label class="field field-wide" for="organization-title">
+                            <span>Organizational Title</span>
+                            <input type="text" id="organization-title" name="organization-title" title="Enter your organizational title using at least seven letters, hyphens, or spaces" autocomplete="organization-title" pattern="[A-Za-z -]{7,}">
+                        </label>
+
+                        <label class="field" for="email">
+                            <span>Email Address</span>
+                            <input type="email" id="email" name="email" title="Enter a valid email address" autocomplete="email" placeholder="example@email.com" required>
+                        </label>
+
+                        <label class="field" for="phone">
+                            <span>Mobile Phone Number</span>
+                            <input type="tel" id="phone" name="phone" title="Enter your mobile phone number" autocomplete="tel" required>
+                        </label>
+
+                        <label class="field field-wide" for="organization">
+                            <span>Business/Organization Name</span>
+                            <input type="text" id="organization" name="organization" title="Enter your business or organization name" autocomplete="organization" required>
+                        </label>
+
+                        <label class="field field-wide" for="membership">
+                            <span>Membership Level</span>
+                            <select id="membership" name="membership" required>
+                                <option value="">Select Membership Level</option>
+                                <option value="np">NP Membership</option>
+                                <option value="bronze">Bronze Membership</option>
+                                <option value="silver">Silver Membership</option>
+                                <option value="gold">Gold Membership</option>
+                            </select>
+                        </label>
+
+                        <label class="field field-wide" for="description">
+                            <span>Business/Organization Description</span>
+                            <textarea id="description" name="description" title="Describe your business or organization" rows="5"></textarea>
+                        </label>
+                    </div>
+
+                    <input type="hidden" id="timestamp" name="timestamp">
+
+                    <input type="submit" class="join-submit" value="Submit Application">
+                </form>
+            </section>
+
+            <aside class="membership-context" aria-labelledby="membership-title">
+                <div class="membership-heading">
+                    <p class="eyebrow">Membership options</p>
+                    <h2 id="membership-title">Choose how you participate</h2>
+                    <p class="membership-intro">Compare the four membership levels and explore the benefits before applying.</p>
+                </div>
+
+                <div class="membership-cards">
+                    <article class="membership-card">
+                        <span class="level-marker" aria-hidden="true">01</span>
+                        <h3>NP Membership</h3>
+                        <p>For registered nonprofit organizations seeking local visibility and community partnership.</p>
+                        <button class="benefits-button" type="button" data-dialog="np-dialog">View Benefits</button>
+                    </article>
+                    <article class="membership-card">
+                        <span class="level-marker" aria-hidden="true">02</span>
+                        <h3>Bronze Membership</h3>
+                        <p>For businesses looking to build connections and establish a presence in the local directory.</p>
+                        <button class="benefits-button" type="button" data-dialog="bronze-dialog">View Benefits</button>
+                    </article>
+                    <article class="membership-card">
+                        <span class="level-marker" aria-hidden="true">03</span>
+                        <h3>Silver Membership</h3>
+                        <p>For growing organizations seeking expanded promotion and more ways to participate.</p>
+                        <button class="benefits-button" type="button" data-dialog="silver-dialog">View Benefits</button>
+                    </article>
+                    <article class="membership-card">
+                        <span class="level-marker" aria-hidden="true">04</span>
+                        <h3>Gold Membership</h3>
+                        <p>For established organizations seeking priority recognition and deeper Chamber engagement.</p>
+                        <button class="benefits-button" type="button" data-dialog="gold-dialog">View Benefits</button>
+                    </article>
+                </div>
+
+                <div class="membership-note">
+                    <h3>Need help choosing?</h3>
+                    <p>Our team can help match your goals to the right level.</p>
+                    <a href="mailto:info@owerrichamber.org">info@owerrichamber.org</a>
+                </div>
+            </aside>
+        </div>
+
+        <dialog class="benefits-dialog" id="np-dialog" aria-labelledby="np-dialog-title">
+            <div class="dialog-content">
+                <button class="dialog-close" type="button" aria-label="Close NP Membership benefits">&times;</button>
+                <p class="eyebrow">Membership benefits</p>
+                <h2 id="np-dialog-title">NP Membership</h2>
+                <p>Designed for eligible nonprofit organizations that want to connect with the Owerri business community.</p>
+                <ul>
+                    <li>Nonprofit membership option</li>
+                    <li>Organization listing in the Chamber directory</li>
+                    <li>Invitations to relevant networking opportunities</li>
+                    <li>Access to Chamber news and community updates</li>
+                </ul>
+            </div>
+        </dialog>
+        <dialog class="benefits-dialog" id="bronze-dialog" aria-labelledby="bronze-dialog-title">
+            <div class="dialog-content">
+                <button class="dialog-close" type="button" aria-label="Close Bronze Membership benefits">&times;</button>
+                <p class="eyebrow">Membership benefits</p>
+                <h2 id="bronze-dialog-title">Bronze Membership</h2>
+                <p>A starting point for businesses that want to become more visible and connected.</p>
+                <ul>
+                    <li>Business listing in the Chamber directory</li>
+                    <li>Networking event invitations</li>
+                    <li>Chamber updates and business resources</li>
+                    <li>Opportunities to connect with other members</li>
+                </ul>
+            </div>
+        </dialog>
+        <dialog class="benefits-dialog" id="silver-dialog" aria-labelledby="silver-dialog-title">
+            <div class="dialog-content">
+                <button class="dialog-close" type="button" aria-label="Close Silver Membership benefits">&times;</button>
+                <p class="eyebrow">Membership benefits</p>
+                <h2 id="silver-dialog-title">Silver Membership</h2>
+                <p>For organizations looking for additional ways to promote their work and take part in Chamber activities.</p>
+                <ul>
+                    <li>All Bronze-level benefits</li>
+                    <li>Expanded business promotion opportunities</li>
+                    <li>Additional event participation opportunities</li>
+                    <li>Opportunities to represent your organization</li>
+                </ul>
+            </div>
+        </dialog>
+        <dialog class="benefits-dialog" id="gold-dialog" aria-labelledby="gold-dialog-title">
+            <div class="dialog-content">
+                <button class="dialog-close" type="button" aria-label="Close Gold Membership benefits">&times;</button>
+                <p class="eyebrow">Membership benefits</p>
+                <h2 id="gold-dialog-title">Gold Membership</h2>
+                <p>For organizations seeking greater recognition and a closer relationship with Chamber initiatives.</p>
+                <ul>
+                    <li>All Silver-level benefits</li>
+                    <li>Priority recognition opportunities</li>
+                    <li>Strategic engagement opportunities</li>
+                    <li>Consideration for sponsorship opportunities</li>
+                </ul>
+            </div>
+        </dialog>
+    </main>
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="contact-info">
+                <h2>Owerri Chamber of Commerce</h2>
+
+                <p>Owerri, Imo State, Nigeria</p>
+                <p>Email: info@owerrichamber.org</p>
+                <p>Phone: +234 800 000 0000</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/" aria-label="Facebook">
+                    <img src="images/facebook.png" alt="" width="40" height="40">
+                </a>
+                <a href="https://www.linkedin.com/in/chineme-mark-2679251a6/" aria-label="LinkedIn">
+                    <img src="images/linkedin.png" alt="" width="40" height="40">
+                </a>
+                <a href="https://www.youtube.com/" aria-label="YouTube">
+                    <img src="images/youtube.png" alt="" width="40" height="40">
+                </a>
+            </div>
+
+            <div class="development-info">
+                <p>Serving local businesses across Owerri</p>
+
+                <p>
+                    &copy; <span id="current-year"></span>
+                    Owerri Chamber of Commerce
+                </p>
+
+                <p>
+                    Last Modification:
+                    <span id="last-modified"></span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/join.js" defer></script>
+</body>
+
+</html>

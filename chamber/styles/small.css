@@ -1,5 +1,4 @@
 /* COLOR VARIABLES */
-
 :root {
     --primary-color: #142d4e;
     --secondary-color: #d9a441;
@@ -11,7 +10,6 @@
 }
 
 /* GENERAL STYLES */
-
 body {
     font-family: "Roboto", Arial, sans-serif;
     background-color: var(--background-color);
@@ -39,7 +37,6 @@ h1 {
 }
 
 /* HEADER */
-
 header {
     background-color: var(--primary-color);
     color: var(--white-color);
@@ -66,7 +63,6 @@ header {
 }
 
 .logo-icon {
-
     color: var(--primary-color);
     padding: 0.4rem;
     border-radius: 5px;
@@ -83,7 +79,6 @@ header {
 }
 
 /* NAVIGATION */
-
 nav {
     display: none;
     width: 100%;
@@ -108,7 +103,6 @@ nav a.active {
 }
 
 /* DIRECTORY SECTION */
-
 .directory-section {
     width: 100%;
 }
@@ -136,7 +130,6 @@ nav a.active {
 }
 
 /* MEMBER CARDS - GRID VIEW */
-
 .members-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -201,7 +194,6 @@ nav a.active {
 }
 
 /* MEMBERSHIP LABEL */
-
 .membership {
     display: inline-block;
     margin-top: 0.4rem;
@@ -212,7 +204,6 @@ nav a.active {
 }
 
 /* FOOTER */
-
 footer {
     background-color: #e3e7eb;
     color: var(--text-color);
@@ -265,11 +256,9 @@ footer {
 }
 
 /* LIST VIEW */
-
 .members-list {
     display: flex;
     flex-direction: column;
-    gap: 0;
 }
 
 .members-list .member-card {
@@ -310,7 +299,6 @@ footer {
 }
 
 /* HOME PAGE */
-
 .home-hero {
     display: grid;
     margin: -1.5rem -1rem 3.5rem;
@@ -330,10 +318,6 @@ footer {
     letter-spacing: 0.14em;
     line-height: 1.4;
     text-transform: uppercase;
-}
-
-.hero-copy .eyebrow {
-    color: #f0c46e;
 }
 
 .home-hero h1 {
@@ -376,11 +360,6 @@ footer {
     color: var(--primary-color);
 }
 
-.button-primary:hover {
-    background: #f0c46e;
-    transform: translateY(-2px);
-}
-
 .text-link {
     color: var(--primary-color);
     font-weight: 700;
@@ -393,6 +372,12 @@ footer {
 .hero-actions .text-link {
     color: var(--white-color);
     text-decoration-color: #f0c46e;
+}
+
+.hero-copy .eyebrow,
+.current-events .eyebrow,
+.events-empty-mark {
+    color: #f0c46e;
 }
 
 .hero-note {
@@ -457,7 +442,7 @@ footer {
     letter-spacing: -0.035em;
 }
 
-.section-heading > p:last-child {
+.section-heading>p:last-child {
     max-width: 38rem;
     margin: 0.8rem 0 0;
     color: #4c5661;
@@ -522,10 +507,6 @@ footer {
     color: var(--white-color);
 }
 
-.current-events .eyebrow {
-    color: #f0c46e;
-}
-
 .current-events h2,
 .weather-heading h2 {
     margin: 0;
@@ -549,7 +530,6 @@ footer {
 }
 
 .events-empty-mark {
-    color: #f0c46e;
     font-size: 1.6rem;
     font-weight: 700;
     line-height: 1;
@@ -573,6 +553,7 @@ footer {
     color: var(--primary-color);
 }
 
+.button-primary:hover,
 .button-light:hover {
     background: #f0c46e;
     transform: translateY(-2px);
@@ -598,16 +579,25 @@ footer {
     color: var(--primary-color);
 }
 
+.weather-location,
+.weather-status,
+.weather-label,
+.weather-details dt,
+.weather-source,
+.forecast-condition,
+.forecast-status,
+.spotlight-status {
+    color: #4c5661;
+}
+
 .weather-location {
     margin: 0 0 0.15rem;
-    color: #4c5661;
     font-size: 0.9rem;
 }
 
 .weather-status {
     min-height: 1.4em;
     margin: 1rem 0;
-    color: #4c5661;
     font-size: 0.85rem;
     line-height: 1.5;
 }
@@ -624,7 +614,6 @@ footer {
 
 .weather-label {
     margin: 0 0 0.15rem;
-    color: #4c5661;
     font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -663,13 +652,12 @@ footer {
     border-top: 1px solid var(--border-color);
 }
 
-.weather-details > div {
+.weather-details>div {
     min-width: 0;
 }
 
 .weather-details dt {
     margin-bottom: 0.25rem;
-    color: #4c5661;
     font-size: 0.75rem;
 }
 
@@ -683,7 +671,6 @@ footer {
 
 .weather-source {
     margin: 1.1rem 0 0;
-    color: #4c5661;
     font-size: 0.72rem;
 }
 
@@ -722,16 +709,15 @@ footer {
     font-size: 0.78rem;
 }
 
-.forecast-temperature {
-    margin-top: 0.45rem !important;
+.forecast-day .forecast-temperature {
+    margin-top: 0.45rem;
     color: var(--primary-color);
     font-size: 1.15rem;
     font-weight: 700;
 }
 
-.forecast-condition {
-    margin-top: 0.3rem !important;
-    color: #4c5661;
+.forecast-day .forecast-condition {
+    margin-top: 0.3rem;
     font-size: 0.72rem;
     overflow-wrap: anywhere;
 }
@@ -739,7 +725,6 @@ footer {
 .forecast-status,
 .spotlight-status {
     margin: 0;
-    color: #4c5661;
     font-size: 0.85rem;
 }
 
@@ -788,7 +773,7 @@ footer {
     padding: 1rem 0.2rem 1.1rem;
 }
 
-.spotlight-caption > p:not(.spotlight-category) {
+.spotlight-caption>p:not(.spotlight-category) {
     margin: 0 0 0.5rem;
     color: var(--text-color);
     font-size: 0.82rem;
@@ -841,7 +826,7 @@ body.dark-theme {
     color: var(--text-color);
 }
 
-body.dark-theme .section-heading > p:last-child,
+body.dark-theme .section-heading>p:last-child,
 body.dark-theme .connection-item p {
     color: #d3dce4;
 }
@@ -851,17 +836,14 @@ body.dark-theme .connection-item h3,
 body.dark-theme .connection-item a,
 body.dark-theme .spotlight h3,
 body.dark-theme .spotlight-caption a,
-body.dark-theme .spotlight-heading .text-link {
-    color: #f2f4f6;
-}
-
 body.dark-theme .weather-heading h2,
 body.dark-theme .weather-temperature,
 body.dark-theme .weather-condition,
 body.dark-theme .weather-details dd,
 body.dark-theme .weather-forecast h3,
 body.dark-theme .forecast-day h4,
-body.dark-theme .forecast-temperature {
+body.dark-theme .forecast-temperature,
+body.dark-theme .spotlight-heading .text-link {
     color: #f2f4f6;
 }
 
@@ -883,4 +865,481 @@ body.dark-theme footer {
 
 body.dark-theme .footer-content h2 {
     color: #f0c46e;
+}
+
+/* JOIN PAGE */
+.join-intro {
+    margin: -1.5rem -1rem 2rem;
+    padding: 2.25rem 1.25rem;
+    background: var(--primary-color);
+    color: var(--white-color);
+}
+
+.join-intro h1 {
+    max-width: 12ch;
+    margin: 0;
+    color: var(--white-color);
+    font-size: clamp(2.25rem, 11vw, 3.25rem);
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+}
+
+.join-intro .eyebrow {
+    color: #f0c46e;
+}
+
+.join-intro>p:last-child {
+    max-width: 40rem;
+    margin: 1.1rem 0 0;
+    color: rgba(255, 255, 255, 0.88);
+    line-height: 1.7;
+}
+
+.join-layout {
+    display: grid;
+    gap: 2.5rem;
+}
+
+.application-panel {
+    min-width: 0;
+    padding: 1.5rem 1.25rem;
+    border-top: 5px solid var(--secondary-color);
+    background: var(--card-color);
+}
+
+.panel-heading {
+    margin-bottom: 1.5rem;
+}
+
+.panel-heading h2,
+.membership-heading h2 {
+    margin: 0;
+    color: var(--primary-color);
+    font-size: clamp(1.55rem, 7vw, 2.1rem);
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+}
+
+.panel-heading>p:last-child {
+    max-width: 38rem;
+    margin: 0.7rem 0 0;
+    color: #4c5661;
+    line-height: 1.65;
+}
+
+.membership-form {
+    min-width: 0;
+}
+
+.form-grid {
+    display: grid;
+    gap: 1.1rem;
+}
+
+.field {
+    min-width: 0;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: var(--primary-color);
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #b9c1c8;
+    border-radius: 3px;
+    background: var(--white-color);
+    color: var(--text-color);
+    font: inherit;
+}
+
+.field input,
+.field select {
+    min-height: 48px;
+    padding: 0.65rem 0.75rem;
+}
+
+.field textarea {
+    min-height: 120px;
+    resize: vertical;
+    padding: 0.75rem;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: var(--primary-color);
+    outline: 3px solid rgba(217, 164, 65, 0.42);
+    outline-offset: 1px;
+}
+
+.join-submit {
+    display: inline-flex;
+    width: 100%;
+    min-height: 50px;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1rem;
+    border: 0;
+    border-radius: 3px;
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.join-submit:hover {
+    background: #f0c46e;
+}
+
+.join-submit:focus-visible,
+.membership-note a:focus-visible {
+    outline: 3px solid #e6a824;
+    outline-offset: 4px;
+}
+
+.membership-context {
+    min-width: 0;
+}
+
+.membership-heading {
+    margin-bottom: 1.1rem;
+}
+
+.level-list {
+    border-top: 1px solid var(--border-color);
+}
+
+.level-item {
+    display: grid;
+    grid-template-columns: 2.2rem 1fr;
+    gap: 0.7rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.level-marker {
+    padding-top: 0.12rem;
+    color: #96650e;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.level-item h3 {
+    margin: 0 0 0.35rem;
+    color: var(--primary-color);
+    font-size: 1.05rem;
+}
+
+.level-item p {
+    margin: 0;
+    color: #4c5661;
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+.membership-note {
+    margin-top: 1.5rem;
+    padding: 1.25rem;
+    background: var(--primary-color);
+    color: var(--white-color);
+}
+
+.membership-note h3 {
+    margin: 0 0 0.35rem;
+    color: var(--white-color);
+    font-size: 1.05rem;
+}
+
+.membership-note p {
+    margin: 0 0 0.7rem;
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.55;
+}
+
+.membership-note a {
+    color: #f0c46e;
+    font-size: 0.9rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+body.dark-theme .join-intro,
+body.dark-theme .membership-note {
+    background: #182533;
+}
+
+body.dark-theme .panel-heading h2,
+body.dark-theme .membership-heading h2,
+body.dark-theme .field label,
+body.dark-theme .level-item h3 {
+    color: #f2f4f6;
+}
+
+body.dark-theme .panel-heading>p:last-child,
+body.dark-theme .level-item p {
+    color: #d3dce4;
+}
+
+body.dark-theme .field input,
+body.dark-theme .field select,
+body.dark-theme .field textarea {
+    border-color: #354555;
+    background: #101923;
+    color: #f2f4f6;
+}
+
+/* JOIN PAGE IMPROVEMENTS: wrapped labels, membership cards and dialogs */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.field>span {
+    color: var(--primary-color);
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea {
+    margin: 0;
+}
+
+.join-submit {
+    appearance: none;
+    border: 0;
+    text-align: center;
+    cursor: pointer;
+}
+
+.membership-intro {
+    margin: 0.65rem 0 1.1rem;
+    color: #4c5661;
+    line-height: 1.6;
+}
+
+.membership-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.membership-card {
+    padding: 1.15rem;
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--secondary-color);
+    border-radius: 4px;
+    background: var(--card-color);
+    box-shadow: 0 5px 16px rgba(20, 35, 50, 0.07);
+    animation: membership-enter 650ms ease both;
+}
+
+.membership-card:nth-child(2) {
+    animation-delay: 100ms;
+}
+
+.membership-card:nth-child(3) {
+    animation-delay: 200ms;
+}
+
+.membership-card:nth-child(4) {
+    animation-delay: 300ms;
+}
+
+.membership-card h3 {
+    margin: 0.45rem 0;
+    color: var(--primary-color);
+    font-size: 1.1rem;
+}
+
+.membership-card p {
+    min-height: 4.5em;
+    margin: 0 0 1rem;
+    color: #4c5661;
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+.benefits-button {
+    min-height: 42px;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 3px;
+    background: transparent;
+    color: var(--primary-color);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.benefits-button:hover,
+.benefits-button:focus-visible {
+    background: var(--primary-color);
+    color: var(--white-color);
+}
+
+.benefits-button:focus-visible,
+.dialog-close:focus-visible {
+    outline: 3px solid #e6a824;
+    outline-offset: 3px;
+}
+
+@keyframes membership-enter {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.benefits-dialog {
+    width: min(92vw, 32rem);
+    max-width: 32rem;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: var(--card-color);
+    color: var(--text-color);
+    box-shadow: 0 18px 55px rgba(0, 0, 0, 0.3);
+}
+
+.benefits-dialog::backdrop {
+    background: rgba(8, 18, 28, 0.68);
+    backdrop-filter: blur(2px);
+}
+
+.dialog-content {
+    position: relative;
+    padding: 2rem 1.5rem 1.5rem;
+}
+
+.dialog-content h2 {
+    margin: 0 2rem 0.7rem 0;
+    color: var(--primary-color);
+}
+
+.dialog-content p:not(.eyebrow) {
+    line-height: 1.6;
+}
+
+.dialog-content li {
+    margin: 0.55rem 0;
+    line-height: 1.5;
+}
+
+.dialog-close {
+    position: absolute;
+    top: 0.65rem;
+    right: 0.75rem;
+    width: 2.25rem;
+    height: 2.25rem;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--text-color);
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+body.dark-theme .field>span,
+body.dark-theme .membership-card h3,
+body.dark-theme .dialog-content h2 {
+    color: #f2f4f6;
+}
+
+body.dark-theme .membership-intro,
+body.dark-theme .membership-card p {
+    color: #d3dce4;
+}
+
+body.dark-theme .membership-card {
+    border-color: #354555;
+    background: var(--card-color);
+}
+
+body.dark-theme .benefits-button {
+    border-color: #f0c46e;
+    color: #f0c46e;
+}
+
+body.dark-theme .benefits-button:hover,
+body.dark-theme .benefits-button:focus-visible {
+    background: #f0c46e;
+    color: #182533;
+}
+
+/* APPLICATION CONFIRMATION PAGE */
+.thankyou-main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem 1rem 4rem;
+}
+
+.thankyou-panel {
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    border-top: 5px solid var(--secondary-color);
+    background: var(--card-color);
+}
+
+.thankyou-panel h1 {
+    margin: 0 0 0.75rem;
+    color: var(--primary-color);
+    font-size: clamp(2rem, 7vw, 3rem);
+}
+
+.thankyou-panel>p:not(.eyebrow) {
+    max-width: 42rem;
+    line-height: 1.65;
+}
+
+.application-summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.35rem 1rem;
+    margin: 1.5rem 0;
+    padding: 1.25rem;
+    border: 1px solid var(--border-color);
+}
+
+.application-summary dt {
+    margin-top: 0.6rem;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.application-summary dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.thankyou-back {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.8rem 1.1rem;
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+body.dark-theme .thankyou-panel h1,
+body.dark-theme .application-summary dt {
+    color: #f2f4f6;
 }

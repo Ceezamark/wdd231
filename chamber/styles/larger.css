@@ -60,7 +60,6 @@
 
     .social-links {
         grid-column: 1 / -1;
-        justify-content: center;
     }
 
     /* HOME PAGE */
@@ -122,7 +121,38 @@
 
     .spotlight-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1.5rem;
+    }
+
+    /* JOIN PAGE */
+
+    .join-intro {
+        margin: -2rem -1.5rem 2.5rem;
+        padding: 3rem 1.5rem;
+    }
+
+    .join-intro h1 {
+        font-size: clamp(3rem, 7vw, 4rem);
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .field-wide {
+        grid-column: 1 / -1;
+    }
+
+    .membership-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .application-summary {
+        grid-template-columns: minmax(10rem, 0.7fr) minmax(0, 1.3fr);
+    }
+
+    .join-submit {
+        width: auto;
+        min-width: 220px;
     }
 }
 
@@ -156,12 +186,10 @@
 
     .footer-content {
         grid-template-columns: 1.2fr 1fr 1.2fr;
-        align-items: start;
     }
 
     .social-links {
         grid-column: auto;
-        justify-content: center;
     }
 
     /* HOME PAGE */
@@ -228,5 +256,21 @@
     .spotlight-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 1.75rem;
+    }
+
+    /* JOIN PAGE */
+
+    .join-intro {
+        margin-bottom: 3.5rem;
+        padding: 3.5rem 2.5rem;
+    }
+
+    .join-layout {
+        grid-template-columns: minmax(0, 1.65fr) minmax(260px, 0.75fr);
+        align-items: start;
+    }
+
+    .application-panel {
+        padding: 2rem;
     }
 }
