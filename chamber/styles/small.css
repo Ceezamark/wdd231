@@ -1,4 +1,5 @@
 /* COLOR VARIABLES */
+
 :root {
     --primary-color: #142d4e;
     --secondary-color: #d9a441;
@@ -10,6 +11,7 @@
 }
 
 /* GENERAL STYLES */
+
 body {
     font-family: "Roboto", Arial, sans-serif;
     background-color: var(--background-color);
@@ -37,6 +39,7 @@ h1 {
 }
 
 /* HEADER */
+
 header {
     background-color: var(--primary-color);
     color: var(--white-color);
@@ -63,6 +66,7 @@ header {
 }
 
 .logo-icon {
+
     color: var(--primary-color);
     padding: 0.4rem;
     border-radius: 5px;
@@ -79,6 +83,7 @@ header {
 }
 
 /* NAVIGATION */
+
 nav {
     display: none;
     width: 100%;
@@ -103,6 +108,7 @@ nav a.active {
 }
 
 /* DIRECTORY SECTION */
+
 .directory-section {
     width: 100%;
 }
@@ -130,6 +136,7 @@ nav a.active {
 }
 
 /* MEMBER CARDS - GRID VIEW */
+
 .members-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -194,6 +201,7 @@ nav a.active {
 }
 
 /* MEMBERSHIP LABEL */
+
 .membership {
     display: inline-block;
     margin-top: 0.4rem;
@@ -204,6 +212,7 @@ nav a.active {
 }
 
 /* FOOTER */
+
 footer {
     background-color: #e3e7eb;
     color: var(--text-color);
@@ -256,6 +265,7 @@ footer {
 }
 
 /* LIST VIEW */
+
 .members-list {
     display: flex;
     flex-direction: column;
@@ -299,6 +309,7 @@ footer {
 }
 
 /* HOME PAGE */
+
 .home-hero {
     display: grid;
     margin: -1.5rem -1rem 3.5rem;
@@ -442,7 +453,7 @@ footer {
     letter-spacing: -0.035em;
 }
 
-.section-heading>p:last-child {
+.section-heading > p:last-child {
     max-width: 38rem;
     margin: 0.8rem 0 0;
     color: #4c5661;
@@ -652,7 +663,7 @@ footer {
     border-top: 1px solid var(--border-color);
 }
 
-.weather-details>div {
+.weather-details > div {
     min-width: 0;
 }
 
@@ -773,7 +784,7 @@ footer {
     padding: 1rem 0.2rem 1.1rem;
 }
 
-.spotlight-caption>p:not(.spotlight-category) {
+.spotlight-caption > p:not(.spotlight-category) {
     margin: 0 0 0.5rem;
     color: var(--text-color);
     font-size: 0.82rem;
@@ -826,7 +837,7 @@ body.dark-theme {
     color: var(--text-color);
 }
 
-body.dark-theme .section-heading>p:last-child,
+body.dark-theme .section-heading > p:last-child,
 body.dark-theme .connection-item p {
     color: #d3dce4;
 }
@@ -868,6 +879,7 @@ body.dark-theme .footer-content h2 {
 }
 
 /* JOIN PAGE */
+
 .join-intro {
     margin: -1.5rem -1rem 2rem;
     padding: 2.25rem 1.25rem;
@@ -888,7 +900,7 @@ body.dark-theme .footer-content h2 {
     color: #f0c46e;
 }
 
-.join-intro>p:last-child {
+.join-intro > p:last-child {
     max-width: 40rem;
     margin: 1.1rem 0 0;
     color: rgba(255, 255, 255, 0.88);
@@ -920,7 +932,7 @@ body.dark-theme .footer-content h2 {
     letter-spacing: -0.035em;
 }
 
-.panel-heading>p:last-child {
+.panel-heading > p:last-child {
     max-width: 38rem;
     margin: 0.7rem 0 0;
     color: #4c5661;
@@ -937,15 +949,10 @@ body.dark-theme .footer-content h2 {
 }
 
 .field {
+    display: flex;
     min-width: 0;
-}
-
-.field label {
-    display: block;
-    margin-bottom: 0.45rem;
-    color: var(--primary-color);
-    font-size: 0.88rem;
-    font-weight: 700;
+    flex-direction: column;
+    gap: 0.45rem;
 }
 
 .field input,
@@ -953,6 +960,7 @@ body.dark-theme .footer-content h2 {
 .field textarea {
     width: 100%;
     box-sizing: border-box;
+    margin: 0;
     border: 1px solid #b9c1c8;
     border-radius: 3px;
     background: var(--white-color);
@@ -981,11 +989,10 @@ body.dark-theme .footer-content h2 {
 }
 
 .join-submit {
-    display: inline-flex;
+    appearance: none;
+    display: block;
     width: 100%;
     min-height: 50px;
-    align-items: center;
-    justify-content: space-between;
     margin-top: 1.5rem;
     padding: 0.75rem 1rem;
     border: 0;
@@ -994,6 +1001,7 @@ body.dark-theme .footer-content h2 {
     color: var(--primary-color);
     font: inherit;
     font-weight: 700;
+    text-align: center;
     cursor: pointer;
 }
 
@@ -1081,12 +1089,12 @@ body.dark-theme .membership-note {
 
 body.dark-theme .panel-heading h2,
 body.dark-theme .membership-heading h2,
-body.dark-theme .field label,
+body.dark-theme .field > span,
 body.dark-theme .level-item h3 {
     color: #f2f4f6;
 }
 
-body.dark-theme .panel-heading>p:last-child,
+body.dark-theme .panel-heading > p:last-child,
 body.dark-theme .level-item p {
     color: #d3dce4;
 }
@@ -1099,30 +1107,12 @@ body.dark-theme .field textarea {
     color: #f2f4f6;
 }
 
-/* JOIN PAGE IMPROVEMENTS: wrapped labels, membership cards and dialogs */
-.field {
-    display: flex;
-    flex-direction: column;
-    gap: 0.45rem;
-}
 
-.field>span {
+/* JOIN PAGE IMPROVEMENTS: wrapped labels, membership cards and dialogs */
+.field > span {
     color: var(--primary-color);
     font-size: 0.88rem;
     font-weight: 700;
-}
-
-.field input,
-.field select,
-.field textarea {
-    margin: 0;
-}
-
-.join-submit {
-    appearance: none;
-    border: 0;
-    text-align: center;
-    cursor: pointer;
 }
 
 .membership-intro {
@@ -1147,17 +1137,9 @@ body.dark-theme .field textarea {
     animation: membership-enter 650ms ease both;
 }
 
-.membership-card:nth-child(2) {
-    animation-delay: 100ms;
-}
-
-.membership-card:nth-child(3) {
-    animation-delay: 200ms;
-}
-
-.membership-card:nth-child(4) {
-    animation-delay: 300ms;
-}
+.membership-card:nth-child(2) { animation-delay: 100ms; }
+.membership-card:nth-child(3) { animation-delay: 200ms; }
+.membership-card:nth-child(4) { animation-delay: 300ms; }
 
 .membership-card h3 {
     margin: 0.45rem 0;
@@ -1198,15 +1180,8 @@ body.dark-theme .field textarea {
 }
 
 @keyframes membership-enter {
-    from {
-        opacity: 0;
-        transform: translateY(18px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
 }
 
 .benefits-dialog {
@@ -1258,7 +1233,7 @@ body.dark-theme .field textarea {
     cursor: pointer;
 }
 
-body.dark-theme .field>span,
+body.dark-theme .field > span,
 body.dark-theme .membership-card h3,
 body.dark-theme .dialog-content h2 {
     color: #f2f4f6;
@@ -1285,6 +1260,11 @@ body.dark-theme .benefits-button:focus-visible {
     color: #182533;
 }
 
+
+
+
+
+
 /* APPLICATION CONFIRMATION PAGE */
 .thankyou-main {
     max-width: 900px;
@@ -1304,7 +1284,7 @@ body.dark-theme .benefits-button:focus-visible {
     font-size: clamp(2rem, 7vw, 3rem);
 }
 
-.thankyou-panel>p:not(.eyebrow) {
+.thankyou-panel > p:not(.eyebrow) {
     max-width: 42rem;
     line-height: 1.65;
 }
