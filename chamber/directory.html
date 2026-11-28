@@ -31,11 +31,11 @@
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/larger.css">
 
+    <script src="scripts/navigation.js" defer></script>
     <script src="scripts/directory.js" defer></script>
 </head>
 
 <body>
-
     <header>
         <div class="header-content">
 
@@ -45,23 +45,18 @@
                 <span>Owerri Chamber of Commerce</span>
             </a>
 
-            <button id="menu-button" aria-label="Open navigation menu">
-                ☰
-            </button>
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="navigation">☰</button>
 
-            <nav id="navigation">
+            <nav id="navigation" aria-label="Main navigation">
                 <a href="index.html">Home</a>
-                <a href="directory.html" class="active">Directory</a>
+                <a href="directory.html" class="active" aria-current="page">Directory</a>
                 <a href="join.html">Join</a>
                 <a href="discover.html">Discover</a>
             </nav>
-
-            <button id="theme-button" aria-label="Toggle dark mode">
-                ◐
-            </button>
+            <button id="theme-button" aria-label="Toggle dark mode">◐</button>
         </div>
     </header>
-
 
     <main>
 
@@ -84,46 +79,31 @@
             </div>
         </div>
     </main>
-
-
     <footer>
-
         <div class="footer-content">
-
             <div class="contact-info">
                 <h2>Owerri Chamber of Commerce</h2>
-                
                 <p>Owerri, Imo State, Nigeria</p>
                 <p>Email: info@owerrichamber.org</p>
                 <p>Phone: +234 800 000 0000</p>
             </div>
 
             <div class="social-links">
-                <a href="https://www.facebook.com/" aria-label="Facebook">
-                    <img src="images/facebook.png" alt="" width="40" height="40">
-                </a>
-                <a href="https://www.linkedin.com/in/chineme-mark-2679251a6/" aria-label="LinkedIn">
-                    <img src="images/linkedin.png" alt="" width="40" height="40">
-                </a>
-                <a href="https://www.youtube.com/" aria-label="YouTube">
-                    <img src="images/youtube.png" alt="" width="40" height="40">
-                </a>
+                <a href="https://www.facebook.com/" aria-label="Facebook"><img src="images/facebook.png" alt=""
+                        width="40" height="40"></a>
+                <a href="https://www.linkedin.com/in/chineme-mark-2679251a6/" aria-label="LinkedIn"><img
+                        src="images/linkedin.png" alt="" width="40" height="40"></a>
+                <a href="https://www.youtube.com/" aria-label="YouTube"><img src="images/youtube.png" alt="" width="40"
+                        height="40"></a>
             </div>
 
             <div class="development-info">
                 <p>Serving local businesses across Owerri</p>
-
-                <p>
-                    &copy; <span id="current-year"></span>
-                    Owerri Chamber of Commerce
-                </p>
-
-                <p>
-                    Last Modification:
-                    <span id="last-modified"></span>
-                </p>
+                <p>&copy; <span id="current-year"></span> Owerri Chamber of Commerce</p>
+                <p>Last Modification: <span id="last-modified"></span></p>
             </div>
         </div>
     </footer>
 </body>
+
 </html>

@@ -1,28 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore business districts, cultural landmarks, and places to visit in Owerri, Imo State.">
-    <title>Discover | Owerri Chamber of Commerce</title>
+    <meta name="description"
+        content="Discover Owerri, Imo State: explore local landmarks, community life, and the places that make the region a destination.">
+    <meta name="author" content="Chineme Ndu-Okoronkwo">
+    <title>Discover Owerri | Owerri Chamber of Commerce</title>
+
     <meta property="og:title" content="Discover Owerri | Owerri Chamber of Commerce">
-    <meta property="og:description" content="Explore business districts, cultural landmarks, and places to visit in Owerri, Imo State.">
-    <meta property="og:image" content="https://ceezamark.github.io/wdd231/chamber/images/business.png">
+    <meta property="og:description"
+        content="Explore local landmarks, community life, and places to visit in Owerri, Imo State.">
+    <meta property="og:image" content="https://ceezamark.github.io/wdd231/chamber/images/owerri-cityscape.webp">
     <meta property="og:url" content="https://ceezamark.github.io/wdd231/chamber/discover.html">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Discover Owerri | Owerri Chamber of Commerce">
+    <meta name="twitter:description"
+        content="Explore local landmarks, community life, and places to visit in Owerri, Imo State.">
+    <meta name="twitter:image" content="https://ceezamark.github.io/wdd231/chamber/images/owerri-cityscape.webp">
+    <meta name="twitter:url" content="https://ceezamark.github.io/wdd231/chamber/discover.html">
+
     <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/medium.css">
+
     <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/discover.js" type="module"></script>
 </head>
+
 <body>
     <header>
         <div class="header-content">
             <a href="index.html" class="logo">
-                <img src="images/logo.svg" class="logo-icon" alt="Owerri Chamber of Commerce Logo" width="50" height="50">
+                <img src="images/logo.svg" class="logo-icon" alt="Owerri Chamber of Commerce Logo" width="50"
+                    height="50">
                 <span>Owerri Chamber of Commerce</span>
             </a>
-            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">☰</button>
+            
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="navigation">☰</button>
+            
             <nav id="navigation" aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="directory.html">Directory</a>
@@ -32,27 +58,65 @@
             <button id="theme-button" aria-label="Toggle dark mode">◐</button>
         </div>
     </header>
+
     <main>
-        <section class="section-heading">
+        <section class="section-heading discover-intro" aria-labelledby="discover-title">
             <p class="eyebrow">Owerri, Imo State</p>
-            <h1>Discover the city</h1>
-            <p>Places for commerce, culture, food, and everyday community life.</p>
+            <h1 id="discover-title">Discover the city</h1>
+            <p>From busy commercial streets to cultural landmarks, get to know the people and places that make Owerri
+                an inviting place to live, work, and visit.</p>
         </section>
-        <div class="connection-list">
-            <article class="connection-item">
-                <span class="connection-number" aria-hidden="true">01</span>
-                <div><h2>Old Government House</h2><p>Explore the historic setting at the heart of state administration and public life.</p></div>
-            </article>
-            <article class="connection-item">
-                <span class="connection-number" aria-hidden="true">02</span>
-                <div><h2>Wetheral Road</h2><p>One of Owerri's busy commercial corridors, known for shops, services, and local activity.</p></div>
-            </article>
-            <article class="connection-item">
-                <span class="connection-number" aria-hidden="true">03</span>
-                <div><h2>Owerri Mall</h2><p>A convenient destination for retail, dining, entertainment, and community gatherings.</p></div>
-            </article>
-        </div>
+
+        <section class="visit-message" aria-label="Your visit">
+            <p id="visit-message" role="status" aria-live="polite">Checking your last visit…</p>
+        </section>
+
+        <section class="area-profile" aria-labelledby="area-profile-title">
+            <div class="area-profile-heading">
+                <p class="eyebrow">A community snapshot</p>
+                <h2 id="area-profile-title">Owerri at a glance</h2>
+                <p>Imo State's capital is a regional center for education, retail, hospitality, and public services.
+                    Its people and Igbo cultural heritage shape the character of the city.</p>
+            </div>
+            <dl class="area-facts">
+                <div>
+                    <dt>Population</dt>
+                    <dd>174,200</dd>
+                    <dd class="fact-note">Owerri Municipal LGA, 2022 projection</dd>
+                </div>
+                <div>
+                    <dt>Capital territory</dt>
+                    <dd>Owerri Municipal, North, and West</dd>
+                    <dd class="fact-note">The wider capital area also includes part of Mbaitoli.</dd>
+                </div>
+                <div>
+                    <dt>Local character</dt>
+                    <dd>Igbo heritage and a lively urban center</dd>
+                    <dd class="fact-note">A hub for local commerce, learning, and community life.</dd>
+                </div>
+            </dl>
+            <p class="profile-source">Population source: <a
+                    href="https://www.citypopulation.de/en/nigeria/admin/imo/NGA017026__owerri_municipal/"
+                    target="_blank" rel="noopener noreferrer">City Population</a>. Its 2022 projection is based on
+                assumed growth rates, not a census; the 2006 census counted 125,337 people in Owerri Municipal LGA.
+                Neither figure represents the wider city territory.</p>
+        </section>
+
+        <section class="discover-places" aria-labelledby="places-title">
+            <div class="discover-places-heading">
+                <div>
+                    <p class="eyebrow">Landmarks and local favorites</p>
+                    <h2 id="places-title">Places to explore</h2>
+                </div>
+                <p>Explore eight points of interest around Owerri. For a trip beyond the city, Oguta Lake is in nearby
+                    Oguta Local Government Area.</p>
+            </div>
+            <div class="discover-grid" id="places-grid" aria-live="polite">
+                <p class="places-status">Loading places to explore…</p>
+            </div>
+        </section>
     </main>
+
     <footer>
         <div class="footer-content">
             <div class="contact-info">
@@ -61,11 +125,16 @@
                 <p>Email: info@owerrichamber.org</p>
                 <p>Phone: +234 800 000 0000</p>
             </div>
+
             <div class="social-links">
-                <a href="https://www.facebook.com/" aria-label="Facebook"><img src="images/facebook.png" alt="" width="40" height="40"></a>
-                <a href="https://www.linkedin.com/in/chineme-mark-2679251a6/" aria-label="LinkedIn"><img src="images/linkedin.png" alt="" width="40" height="40"></a>
-                <a href="https://www.youtube.com/" aria-label="YouTube"><img src="images/youtube.png" alt="" width="40" height="40"></a>
+                <a href="https://www.facebook.com/" aria-label="Facebook"><img src="images/facebook.png" alt=""
+                        width="40" height="40"></a>
+                <a href="https://www.linkedin.com/in/chineme-mark-2679251a6/" aria-label="LinkedIn"><img
+                        src="images/linkedin.png" alt="" width="40" height="40"></a>
+                <a href="https://www.youtube.com/" aria-label="YouTube"><img src="images/youtube.png" alt="" width="40"
+                        height="40"></a>
             </div>
+
             <div class="development-info">
                 <p>Serving local businesses across Owerri</p>
                 <p>&copy; <span id="current-year"></span> Owerri Chamber of Commerce</p>

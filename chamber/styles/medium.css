@@ -1,0 +1,370 @@
+.discover-intro {
+    margin-bottom: 1.5rem;
+}
+
+.discover-intro h1 {
+    margin: 0;
+    font-size: clamp(2.2rem, 8vw, 3.5rem);
+    letter-spacing: -0.045em;
+}
+
+.discover-intro > p:last-child {
+    max-width: 42rem;
+    margin: 0.8rem 0 0;
+    color: #4c5661;
+    line-height: 1.7;
+}
+
+.visit-message {
+    margin: 0 0 2.5rem;
+    padding: 1rem 1.2rem;
+    border-left: 4px solid var(--secondary-color);
+    background: var(--card-color);
+    box-shadow: 0 2px 8px rgba(20, 45, 78, 0.06);
+}
+
+.visit-message p {
+    margin: 0;
+    color: var(--primary-color);
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.area-profile {
+    margin-bottom: 3.5rem;
+    padding: 1.4rem;
+    border: 1px solid var(--border-color);
+    background: var(--card-color);
+}
+
+.area-profile-heading {
+    max-width: 48rem;
+}
+
+.area-profile-heading .eyebrow,
+.discover-places-heading .eyebrow {
+    margin: 0 0 0.45rem;
+}
+
+.area-profile-heading h2,
+.discover-places-heading h2 {
+    margin: 0;
+    color: var(--primary-color);
+    font-size: clamp(1.6rem, 5vw, 2rem);
+}
+
+.area-profile-heading > p:last-child,
+.discover-places-heading > p {
+    margin: 0.65rem 0 0;
+    color: #4c5661;
+    line-height: 1.65;
+}
+
+.area-facts {
+    display: grid;
+    gap: 1rem;
+    margin: 1.5rem 0 0;
+}
+
+.area-facts > div {
+    min-width: 0;
+    padding: 1rem 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.area-facts dt {
+    margin-bottom: 0.4rem;
+    color: #596575;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.area-facts dd {
+    margin: 0;
+    color: var(--primary-color);
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.area-facts .fact-note {
+    margin-top: 0.35rem;
+    color: #596575;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.profile-source {
+    margin: 0.8rem 0 0;
+    color: #596575;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.profile-source a,
+.discover-card figcaption a {
+    color: #174e7a;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.discover-places {
+    margin-bottom: 1rem;
+}
+
+.discover-places-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-bottom: 1.4rem;
+}
+
+.discover-places-heading > div {
+    flex: 1 1 40%;
+}
+
+.discover-places-heading > p {
+    max-width: 37rem;
+    margin-top: 0;
+}
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "place-1"
+        "place-2"
+        "place-3"
+        "place-4"
+        "place-5"
+        "place-6"
+        "place-7"
+        "place-8";
+    gap: 1rem;
+}
+
+.places-status {
+    margin: 0;
+    color: #4c5661;
+}
+
+.discover-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.4rem;
+    background: var(--card-color);
+    box-shadow: 0 3px 12px rgba(20, 45, 78, 0.07);
+}
+
+.discover-card--1 {
+    grid-area: place-1;
+}
+
+.discover-card--2 {
+    grid-area: place-2;
+}
+
+.discover-card--3 {
+    grid-area: place-3;
+}
+
+.discover-card--4 {
+    grid-area: place-4;
+}
+
+.discover-card--5 {
+    grid-area: place-5;
+}
+
+.discover-card--6 {
+    grid-area: place-6;
+}
+
+.discover-card--7 {
+    grid-area: place-7;
+}
+
+.discover-card--8 {
+    grid-area: place-8;
+}
+
+.discover-card h2 {
+    margin: 0 0 0.8rem;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    line-height: 1.3;
+}
+
+.discover-card figure {
+    width: 100%;
+    margin: 0 0 0.9rem;
+    overflow: hidden;
+    background: #e3e7eb;
+}
+
+.discover-card figure img {
+    display: block;
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+    transition: filter 180ms ease, transform 180ms ease;
+}
+
+.discover-card figcaption {
+    padding: 0.5rem 0.6rem;
+    color: #596575;
+    font-size: 0.72rem;
+    line-height: 1.4;
+}
+
+.discover-card address {
+    margin-bottom: 0.65rem;
+    color: #596575;
+    font-size: 0.85rem;
+    font-style: normal;
+    line-height: 1.5;
+}
+
+.discover-card-description {
+    margin: 0 0 1rem;
+    color: var(--text-color);
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.learn-more {
+    min-height: 44px;
+    margin-top: auto;
+    padding: 0.65rem 1rem;
+    border: 0;
+    border-radius: 0.2rem;
+    background: var(--primary-color);
+    color: var(--white-color);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.learn-more:hover,
+.learn-more:focus-visible {
+    background: #244b75;
+}
+
+.learn-more:focus-visible,
+.discover-card figcaption a:focus-visible,
+.profile-source a:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+    .area-profile {
+        padding: 1.6rem;
+    }
+
+    .area-facts {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.2rem;
+    }
+
+    .discover-places-heading {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+    }
+
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: minmax(11rem, auto);
+        grid-template-areas:
+            "place-1 place-2"
+            "place-1 place-3"
+            "place-4 place-3"
+            "place-5 place-6"
+            "place-7 place-6"
+            "place-8 place-8";
+    }
+
+    .discover-card {
+        padding: 1.1rem;
+    }
+}
+
+@media screen and (min-width: 1025px) {
+    .area-profile {
+        padding: 2rem;
+    }
+
+    .area-facts {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    .discover-places-heading {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+        margin-bottom: 1.6rem;
+    }
+
+    .discover-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-auto-rows: minmax(11rem, auto);
+        grid-template-areas:
+            "place-1 place-1 place-2 place-3"
+            "place-1 place-1 place-4 place-3"
+            "place-5 place-6 place-6 place-7"
+            "place-8 place-8 place-8 place-7";
+        gap: 1.2rem;
+    }
+
+    .discover-card {
+        padding: 1.2rem;
+    }
+
+    .discover-card h2 {
+        font-size: 1.3rem;
+    }
+}
+
+@media (hover: hover) and (min-width: 641px) {
+    .discover-card figure:hover img {
+        filter: saturate(1.2) contrast(1.04);
+        transform: scale(1.04);
+    }
+}
+
+body.dark-theme .discover-intro > p:last-child,
+body.dark-theme .area-profile-heading > p:last-child,
+body.dark-theme .discover-places-heading > p,
+body.dark-theme .area-facts dt,
+body.dark-theme .area-facts .fact-note,
+body.dark-theme .profile-source,
+body.dark-theme .discover-card figcaption,
+body.dark-theme .discover-card address,
+body.dark-theme .places-status {
+    color: #d3dce4;
+}
+
+body.dark-theme .visit-message p,
+body.dark-theme .area-profile-heading h2,
+body.dark-theme .discover-places-heading h2,
+body.dark-theme .area-facts dd,
+body.dark-theme .discover-card h3 {
+    color: #f2f4f6;
+}
+
+body.dark-theme .profile-source a,
+body.dark-theme .discover-card figcaption a {
+    color: #f0c46e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .discover-card figure img {
+        transition: none;
+    }
+}

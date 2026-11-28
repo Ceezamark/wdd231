@@ -3,11 +3,6 @@ const membersContainer = document.querySelector("#members-container");
 const gridButton = document.querySelector("#grid-button");
 const listButton = document.querySelector("#list-button");
 
-const menuButton = document.querySelector("#menu-button");
-const navigation = document.querySelector("#navigation");
-
-const themeButton = document.querySelector("#theme-button");
-
 function getMembership(level) {
     if (level === 3) {
         return "Gold Membership";
@@ -144,34 +139,3 @@ listButton.addEventListener("click", () => {
     gridButton.setAttribute("aria-pressed", "false");
 
 });
-
-menuButton.addEventListener("click", () => {
-
-    navigation.classList.toggle("open");
-
-    const isOpen = navigation.classList.contains("open");
-
-    menuButton.setAttribute("aria-expanded", isOpen);
-
-    menuButton.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation menu" : "Open navigation menu"
-    );
-
-});
-
-themeButton.addEventListener("click", () => {
-
-    document.body.classList.toggle("dark-theme");
-
-});
-
-const currentYear = document.querySelector("#current-year");
-
-currentYear.textContent = new Date().getFullYear();
-
-const lastModified = document.querySelector("#last-modified");
-
-const modifiedDate = new Date(document.lastModified);
-
-lastModified.textContent = modifiedDate.toLocaleString();
