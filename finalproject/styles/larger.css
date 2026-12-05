@@ -29,7 +29,7 @@
 
 @media (prefers-reduced-motion: reduce) {
     * {
-        scroll-behavior: auto !important;
-        transition: none !important;
+        scroll-behavior: auto;
+        transition: none;
     }
 }
