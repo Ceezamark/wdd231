@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "name": "Port Harcourt Pleasure Park",
+    "category": "Recreation",
+    "location": "Moscow Road area",
+    "description": "A family-friendly urban park with open spaces and recreational activities.",
+    "bestFor": "culture lovers",
+    "image": "images/place-01.png",
+    "imageAlt": "Lake at Port Harcourt Pleasure Park",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 2,
+    "name": "Isaac Boro Park",
+    "category": "Culture & History",
+    "location": "Old GRA area",
+    "description": "A public park and landmark associated with Niger Delta history.",
+    "bestFor": "first-time visitors",
+    "image": "images/place-02.png",
+    "imageAlt": "Garden grounds at Isaac Boro Park",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 3,
+    "name": "Port Harcourt Tourist Beach",
+    "category": "Waterfront",
+    "location": "Okrika waterfront area",
+    "description": "A waterfront leisure destination. Confirm access and current conditions locally.",
+    "bestFor": "families",
+    "image": "images/place-03.png",
+    "imageAlt": "Speedboat making ripples near Bonny Island",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 4,
+    "name": "Bonny Island",
+    "category": "Nature & Culture",
+    "location": "Bonny, Rivers State",
+    "description": "A coastal destination known for waterways, beaches and local heritage.",
+    "bestFor": "culture lovers",
+    "image": "images/place-04.png",
+    "imageAlt": "Traditional thatched house on Bonny Island",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 5,
+    "name": "Finima Nature Park",
+    "category": "Nature",
+    "location": "Bonny Island",
+    "description": "A conservation area with forest habitat and local biodiversity.",
+    "bestFor": "first-time visitors",
+    "image": "images/place-05.png",
+    "imageAlt": "Forest setting in Finima Nature Park",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 6,
+    "name": "Port Harcourt Zoo",
+    "category": "Nature & Family",
+    "location": "Port Harcourt",
+    "description": "A possible family outing for visitors interested in wildlife. Verify current status.",
+    "bestFor": "families",
+    "image": "images/place-06.png",
+    "imageAlt": "Wooden seats in Finima Nature Park, illustrating a nature outing",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 7,
+    "name": "National Museum, Port Harcourt",
+    "category": "Culture & History",
+    "location": "Port Harcourt",
+    "description": "A place to explore regional history and cultural heritage. Confirm visiting arrangements.",
+    "bestFor": "culture lovers",
+    "image": "images/place-07.png",
+    "imageAlt": "Isaac Boro Garden Park, a Port Harcourt public landmark",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 8,
+    "name": "Rivers State Cultural Centre",
+    "category": "Culture",
+    "location": "Port Harcourt",
+    "description": "A venue associated with cultural performances and events. Check current programmes.",
+    "bestFor": "first-time visitors",
+    "image": "images/place-08.png",
+    "imageAlt": "View of Port Harcourt town",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 9,
+    "name": "Rivers State Secretariat area",
+    "category": "City Landmark",
+    "location": "Port Harcourt",
+    "description": "A notable civic and administrative part of the city.",
+    "bestFor": "families",
+    "image": "images/place-09.png",
+    "imageAlt": "Buildings in Port Harcourt town",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 10,
+    "name": "Pleasure Park waterfront area",
+    "category": "Recreation",
+    "location": "Port Harcourt",
+    "description": "Explore the wider leisure area and look for suitable family activities.",
+    "bestFor": "culture lovers",
+    "image": "images/place-10.png",
+    "imageAlt": "Visitor cart touring Port Harcourt Pleasure Park",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 11,
+    "name": "Woji waterfront",
+    "category": "Waterfront",
+    "location": "Woji, Port Harcourt",
+    "description": "A neighbourhood waterfront area reflecting the city's relationship with waterways.",
+    "bestFor": "first-time visitors",
+    "image": "images/place-11.png",
+    "imageAlt": "Waterfront at Emenike Diobu, Port Harcourt",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 12,
+    "name": "Eleme Junction area",
+    "category": "City & Shopping",
+    "location": "Eleme axis",
+    "description": "A busy urban corridor with access to shops and services.",
+    "bestFor": "families",
+    "image": "images/place-12.png",
+    "imageAlt": "Mile 1 market in Port Harcourt",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 13,
+    "name": "Ogbunabali waterfront",
+    "category": "Waterfront",
+    "location": "Port Harcourt",
+    "description": "A creek-side area offering a glimpse of waterways around the city.",
+    "bestFor": "culture lovers",
+    "image": "images/place-03.png",
+    "imageAlt": "Speedboat near Bonny Island, illustrating Rivers State waterways",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 14,
+    "name": "Rumuokoro market area",
+    "category": "Shopping & Local Life",
+    "location": "Rumuokoro, Port Harcourt",
+    "description": "A busy commercial district with a range of goods and services.",
+    "bestFor": "first-time visitors",
+    "image": "images/place-14.png",
+    "imageAlt": "Busy stalls at Mile 1 market, illustrating local commerce",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  },
+  {
+    "id": 15,
+    "name": "Choba waterfront and community",
+    "category": "Local Experience",
+    "location": "Choba, Port Harcourt",
+    "description": "A university-community area with local food and everyday experiences.",
+    "bestFor": "families",
+    "image": "images/place-15.png",
+    "imageAlt": "Local bole food stand in Port Harcourt",
+    "note": "Visitor details can change. Confirm access, safety, transport and opening times before travelling."
+  }
+]

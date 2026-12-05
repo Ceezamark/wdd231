@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Submission | Explore Port Harcourt</title>
+    <meta name="description"
+        content="Review recommendation form information submitted on the Explore Port Harcourt student project.">
+    <meta name="author" content="Chineme Ndu-Okoronkwo">
+
+    <meta property="og:title" content="Form Submission | Explore Port Harcourt">
+    <meta property="og:description"
+        content="Review recommendation form information submitted on the Explore Port Harcourt student project.">
+    <meta property="og:image" content="https://ceezamark.github.io/wdd231/finalproject/images/place-01.png">
+    <meta property="og:url" content="https://ceezamark.github.io/wdd231/finalproject/form-action.html">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Form Submission | Explore Port Harcourt">
+    <meta name="twitter:description"
+        content="Review recommendation form information submitted on the Explore Port Harcourt student project.">
+    <meta name="twitter:image" content="https://ceezamark.github.io/wdd231/finalproject/images/place-01.png">
+    <meta name="twitter:url" content="https://ceezamark.github.io/wdd231/finalproject/form-action.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>Explore
+                <strong>Port Harcourt</strong><small>Discover the Garden City</small></span></a><button
+            class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav" type="button"><span
+                class="sr-only">Toggle navigation</span>☰</button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
+                href="places.html">Places to Visit</a><a href="guide.html">Travel Guide</a></nav>
+    </header>
+    <main id="main" tabindex="-1">
+        <section class="page-hero">
+            <p class="eyebrow">THANK YOU</p>
+            <h1>Recommendation received</h1>
+            <p>Your form information is shown below. This demonstration uses the page URL and does not send data to a
+                server.</p>
+        </section>
+        <!-- form-action.js reads the query string and inserts the submitted values here. -->
+        <section class="submission section-space">
+            <h2>Submitted information</h2>
+            <dl id="submission-details" class="details-list"></dl><a class="button button-primary"
+                href="guide.html">Back to travel guide</a>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="footer-brand" href="index.html">Explore Port Harcourt</a>
+        <p>Discover places, culture and experiences in Rivers State, Nigeria.</p>
+        <div class="footer-links"><a href="attributions.html">Attributions</a><a href="form-action.html">Form
+                submissions</a></div>
+        <p class="copyright">© <span id="year"></span> Explore Port Harcourt · Student project</p>
+        <p class="copyright">Last Modification: <span id="last-modified"></span></p>
+    </footer>
+</body>
+
+</html>

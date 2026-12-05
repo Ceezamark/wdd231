@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Places to Visit | Explore Port Harcourt</title>
+    <meta name="description"
+        content="Browse attractions, parks, waterfront destinations and cultural places in Port Harcourt and Rivers State.">
+    <meta name="author" content="Chineme Ndu-Okoronkwo">
+
+    <meta property="og:title" content="Places to Visit | Explore Port Harcourt">
+    <meta property="og:description"
+        content="Browse attractions, parks, waterfront destinations and cultural places in Port Harcourt and Rivers State.">
+    <meta property="og:image" content="https://ceezamark.github.io/wdd231/finalproject/images/place-01.png">
+    <meta property="og:url" content="https://ceezamark.github.io/wdd231/finalproject/places.html">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Places to Visit | Explore Port Harcourt">
+    <meta name="twitter:description"
+        content="Browse attractions, parks, waterfront destinations and cultural places in Port Harcourt and Rivers State.">
+    <meta name="twitter:image" content="https://ceezamark.github.io/wdd231/finalproject/images/place-01.png">
+    <meta name="twitter:url" content="https://ceezamark.github.io/wdd231/finalproject/places.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>Explore
+                <strong>Port Harcourt</strong><small>Discover the Garden City</small></span></a><button
+            class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav" type="button"><span
+                class="sr-only">Toggle navigation</span>☰</button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
+                href="places.html">Places to Visit</a><a href="guide.html">Travel Guide</a></nav>
+    </header>
+    <main id="main" tabindex="-1">
+        <section class="page-hero">
+            <p class="eyebrow">EXPLORE THE CITY</p>
+            <h1>Places to visit</h1>
+            <p>Browse parks, cultural places, waterfront communities and local experiences around Port Harcourt and
+                Rivers State.</p>
+        </section>
+        <!-- places.js loads the JSON data and updates this grid when filters change. -->
+        <section class="section-space">
+            <div class="toolbar"><label for="search-places">Search places<input id="search-places" type="search"
+                        placeholder="Try a name or location"></label><label for="category-filter">Filter by
+                    category<select id="category-filter">
+                        <option value="all">All categories</option>
+                    </select></label><label class="saved-toggle"><input type="checkbox" id="saved-only"> Show saved
+                    only</label></div>
+            <p id="results-status" aria-live="polite">Loading places…</p>
+            <div id="places-grid" class="places-grid" aria-busy="true"></div>
+            <div id="places-error" class="notice" hidden>We could not load places. Refresh the page or try again later.
+            </div>
+        </section>
+        <!-- The details dialog is filled in by places.js when a visitor selects a place. -->
+        <dialog id="place-dialog" class="place-dialog" aria-labelledby="dialog-title">
+            <div class="dialog-inner"><button class="dialog-close" type="button"
+                    aria-label="Close details">×</button><img id="dialog-image" src="images/place-01.png" alt="">
+                <p id="dialog-category" class="eyebrow"></p>
+                <h2 id="dialog-title"></h2>
+                <p id="dialog-location"></p>
+                <p id="dialog-description"></p>
+                <p id="dialog-note"></p>
+            </div>
+        </dialog>
+    </main>
+    <footer class="site-footer"><a class="footer-brand" href="index.html">Explore Port Harcourt</a>
+        <p>Discover places, culture and experiences in Rivers State, Nigeria.</p>
+        <div class="footer-links"><a href="attributions.html">Attributions</a><a href="form-action.html">Form
+                submissions</a></div>
+        <p class="copyright">© <span id="year"></span> Explore Port Harcourt · Student project</p>
+        <p class="copyright">Last Modification: <span id="last-modified"></span></p>
+    </footer>
+</body>
+
+</html>

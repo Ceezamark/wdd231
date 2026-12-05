@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Guide | Explore Port Harcourt</title>
+
+    <meta name="description"
+        content="Travel tips for Port Harcourt, including accommodation, restaurants, transportation and visitor recommendations.">
+    <meta name="author" content="Chineme Ndu-Okoronkwo">
+
+    <meta property="og:title" content="Travel Guide | Explore Port Harcourt">
+    <meta property="og:description"
+        content="Travel tips for Port Harcourt, including accommodation, restaurants, transportation and visitor recommendations.">
+    <meta property="og:image" content="https://ceezamark.github.io/wdd231/finalproject/images/place-01.png">
+    <meta property="og:url" content="https://ceezamark.github.io/wdd231/finalproject/guide.html">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Travel Guide | Explore Port Harcourt">
+    <meta name="twitter:description"
+        content="Travel tips for Port Harcourt, including accommodation, restaurants, transportation and visitor recommendations.">
+    <meta name="twitter:image" content="https://ceezamark.github.io/wdd231/finalproject/images/place-01.png">
+    <meta name="twitter:url" content="https://ceezamark.github.io/wdd231/finalproject/guide.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>Explore
+                <strong>Port Harcourt</strong><small>Discover the Garden City</small></span></a><button
+            class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav" type="button"><span
+                class="sr-only">Toggle navigation</span>☰</button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
+                href="places.html">Places to Visit</a><a href="guide.html">Travel Guide</a></nav>
+    </header>
+    <main id="main" tabindex="-1">
+        <section class="page-hero">
+            <p class="eyebrow">BEFORE YOU GO</p>
+            <h1>Your Port Harcourt travel guide</h1>
+            <p>Helpful starting points for accommodation, food, transportation and making the most of your visit.</p>
+        </section>
+        <section class="guide-grid section-space">
+            <article class="guide-card">
+                <div class="guide-icon">⌂</div>
+                <h2>Where to stay</h2>
+                <p>Compare accommodation by location, budget and transport needs. Check recent reviews, security
+                    arrangements, cancellation terms and exact address before booking.</p>
+            </article>
+            <article class="guide-card">
+                <div class="guide-icon">♨</div>
+                <h2>Food and dining</h2>
+                <p>Ask residents or your accommodation host for current recommendations. Confirm opening hours, menu
+                    prices and dietary options directly with each venue.</p>
+            </article>
+            <article class="guide-card">
+                <div class="guide-icon">↗</div>
+                <h2>Getting around</h2>
+                <p>Plan journeys in advance. Use reputable transport providers, agree fares before a trip where
+                    applicable and allow extra time for traffic.</p>
+            </article>
+            <article class="guide-card">
+                <div class="guide-icon">✓</div>
+                <h2>Visitor tips</h2>
+                <p>Check weather, keep valuables secure, respect local customs and confirm attractions are open. Use
+                    reputable local operators for waterways or out-of-town trips.</p>
+            </article>
+        </section>
+        <section class="form-section section-space">
+            <div>
+                <p class="eyebrow">HELP US IMPROVE</p>
+                <h2>Recommend a place</h2>
+                <p>Send us a recommendation. This student project does not store information on a server; your
+                    submission is displayed on the next page.</p>
+            </div>
+            <!-- GET keeps this server-free demo simple; form-action.js displays the submitted values. -->
+            <form action="form-action.html" method="get" class="recommend-form"><label for="visitor-name">Your
+                    name<input id="visitor-name" name="name" autocomplete="name" required maxlength="60"></label><label
+                    for="visitor-email">Email address<input id="visitor-email" name="email" type="email"
+                        autocomplete="email" required></label><label for="place-name">Place to recommend<input
+                        id="place-name" name="place" required maxlength="100"></label><label for="message">Why should
+                    visitors check it out?<textarea id="message" name="message" rows="4" required
+                        maxlength="500"></textarea></label><button class="button button-primary" type="submit">Submit
+                    recommendation</button></form>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="footer-brand" href="index.html">Explore Port Harcourt</a>
+        <p>Discover places, culture and experiences in Rivers State, Nigeria.</p>
+        <div class="footer-links"><a href="attributions.html">Attributions</a><a href="form-action.html">Form
+                submissions</a></div>
+        <p class="copyright">© <span id="year"></span> Explore Port Harcourt · Student project</p>
+        <p class="copyright">Last Modification: <span id="last-modified"></span></p>
+    </footer>
+</body>
+
+</html>
